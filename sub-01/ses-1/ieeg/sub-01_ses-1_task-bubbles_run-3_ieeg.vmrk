@@ -1,0 +1,29 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-01_ses-1_task-bubbles_run-3_ieeg.eeg
+
+[Marker Infos]
+Mk1=New Segment,,1,1,0
+Mk2=Stimulus,experiment_started,30353,1,0
+Mk3=Stimulus,new_target_0,30354,1,0
+Mk4=Stimulus,target_reached_0,36085,1,0
+Mk5=Stimulus,new_target_1,36088,1,0
+Mk6=Stimulus,target_reached_1,41953,1,0
+Mk7=Stimulus,new_target_2,41956,1,0
+Mk8=Stimulus,target_reached_2,46939,1,0
+Mk9=Stimulus,new_target_3,46946,1,0
+Mk10=Stimulus,target_reached_3,50690,1,0
+Mk11=Stimulus,new_target_4,50694,1,0
+Mk12=Stimulus,target_reached_4,57531,1,0
+Mk13=Stimulus,new_target_5,57533,1,0
+Mk14=Stimulus,target_reached_5,63245,1,0
+Mk15=Stimulus,new_target_6,63248,1,0
+Mk16=Stimulus,target_reached_6,69486,1,0
+Mk17=Stimulus,new_target_7,69488,1,0
+Mk18=Stimulus,target_reached_7,76075,1,0
+Mk19=Stimulus,new_target_8,76079,1,0
+Mk20=Stimulus,target_reached_8,81229,1,0
+Mk21=Stimulus,new_target_9,81233,1,0
+Mk22=Stimulus,experiment_finished,81240,1,0

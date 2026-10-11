@@ -1,0 +1,6 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "Coordinates as released in electrode_locations.csv (coord_x/y/z) with a FreeSurfer label per contact (Destrieux cortical 'ctx_?h_*' and aseg subcortical names). The release does not state the coordinate space; the companion file is named elec_all_warped.mat, which suggests a template-warped space, but this is not asserted here (space-Other). Units assumed mm from the value range.",
+  "iEEGCoordinateProcessingDescription": "Release electrode table (contact coordinates and FreeSurfer parcellation labels); no processing here."
+}

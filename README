@@ -1,0 +1,75 @@
+# sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients (Ottenhoff et al., 2025)
+
+Stereotactic EEG recorded while patients implanted for epilepsy monitoring performed a 3D reaching task: targets
+('bubbles') appear in 3D space and the patient moves the hand to reach them; the hand is tracked with a Leap Motion controller.
+Used in "Decoding continuous goal-directed movement from human brain-wide intracranial recordings" (Cell Reports 2025,
+doi:10.1016/j.celrep.2025.116328): 12 movement kinematics were decoded from low-, mid- and high-frequency sEEG activity with PSID.
+
+Abstract (OSF): "Reaching out your hand is an effortless yet complex behavior that is indispensable in daily life. [...] Here, we
+decode 12 kinematics of goal-directed reaching behavior from 18 participants implanted with stereotactic-electroencephalography
+electrodes performing a 3D reaching task. [...] Neural correlates of movements are observed throughout the brain, including deeper
+structures."
+
+## Source
+- OSF project e23v9 (Ottenhoff et al.), licence CC-By Attribution 4.0 International. `data.zip` holds, per participant, the
+  Lab Streaming Layer recordings (`session_N/bubbles_k.xdf`) and `electrode_locations.csv`; `data_overview.md` lists hand used
+  and handedness per run. All of it is kept byte-identical in `sourcedata/osf_e23v9/`.
+- 18 participants, 32 runs, 2.63 h of sEEG at 1024 Hz (Micromed amplifier, LSL stream 'Micromed', float32 microvolts).
+
+## Content
+- `sub-XX/ses-N/ieeg/*_task-bubbles_run-k_ieeg.*`: BrainVision IEEE float32 in µV, the XDF samples unchanged, written at the
+  nominal 1024 Hz (the LSL timestamps are not used to resample; effective rates and timestamp gaps are in code/conversion_report.json
+  and stream breaks detected by pyxdf's dejittering (timestamp jump > 1 s or > 500 samples) are listed in events.tsv as `recording_gap`). Channel types: contacts present in the release electrode
+  table = SEEG; `EKG+` = ECG; `MKR*` = TRIG; other Micromed channel labels (E*, EE*) = MISC (not in the electrode table).
+- `events.tsv`: the 'Bubble' LSL markers (experiment_started, new_target / target_reached with the target index and 3D position,
+  experiment_finished), relative to the first EEG sample.
+- `*_recording-leapmotion_physio.tsv.gz`: the 30-channel Leap Motion hand-tracking stream ('LeapLSL'), irregularly sampled
+  (~44 Hz); the first column is the LSL time relative to the first EEG sample. Channel labels are those of the XDF stream
+  (generic `leap_NN` where the stream has none).
+- Electrodes: `electrode_locations.csv` of the release (x, y, z, FreeSurfer label per contact, PTD where present), written as
+  `space-Other`: the release does not state the coordinate space (its MAT companion is named `elec_all_warped.mat`).
+- Runs:
+- sub-01 ses-1 run-1: 2.8 min, 126 channels (111 sEEG), 21 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-01 ses-1 run-2: 2.5 min, 126 channels (111 sEEG), 21 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-01 ses-1 run-3: 1.5 min, 126 channels (111 sEEG), 21 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-02 ses-1 run-1: 9.7 min, 103 channels (100 sEEG), 98 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-02 ses-1 run-2: 10.4 min, 103 channels (100 sEEG), 94 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-02 ses-2 run-1: 7.2 min, 103 channels (100 sEEG), 383 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-03 ses-1 run-1: 15.3 min, 115 channels (112 sEEG), 100 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-04 ses-1 run-1: 4.9 min, 118 channels (115 sEEG), 305 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-05 ses-1 run-1: 4.1 min, 60 channels (57 sEEG), 299 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-06 ses-1 run-1: 4.3 min, 90 channels (87 sEEG), 87 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-06 ses-1 run-2: 2.9 min, 90 channels (87 sEEG), 65 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-06 ses-2 run-1: 8.9 min, 90 channels (87 sEEG), 140 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-07 ses-1 run-1: 1.7 min, 60 channels (57 sEEG), 63 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-07 ses-1 run-3: 3.0 min, 60 channels (57 sEEG), 271 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-07 ses-1 run-4: 2.4 min, 60 channels (57 sEEG), 263 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-07 ses-2 run-1: 2.3 min, 60 channels (57 sEEG), 277 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-08 ses-1 run-1: 7.7 min, 111 channels (108 sEEG), 363 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-09 ses-1 run-1: 6.1 min, 130 channels (127 sEEG), 308 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-10 ses-1 run-1: 3.8 min, 90 channels (87 sEEG), 281 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-10 ses-1 run-2: 3.6 min, 90 channels (87 sEEG), 283 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-11 ses-1 run-1: 9.4 min, 106 channels (103 sEEG), 349 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-11 ses-1 run-2: 3.6 min, 106 channels (103 sEEG), 325 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-11 ses-1 run-3: 4.7 min, 106 channels (103 sEEG), 314 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-12 ses-1 run-1: 4.8 min, 84 channels (81 sEEG), 303 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-12 ses-1 run-2: 3.6 min, 84 channels (81 sEEG), 287 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-13 ses-1 run-1: 3.4 min, 66 channels (63 sEEG), 319 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-14 ses-1 run-1: 4.5 min, 130 channels (127 sEEG), 309 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-15 ses-1 run-1: 2.9 min, 130 channels (127 sEEG), 289 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-15 ses-2 run-1: 3.1 min, 130 channels (127 sEEG), 282 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-16 ses-1 run-1: 2.6 min, 56 channels (53 sEEG), 295 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-17 ses-1 run-1: 7.3 min, 130 channels (115 sEEG), 299 markers, 0 stream breaks (max timestamp step 0.001 s)
+- sub-18 ses-1 run-1: 2.9 min, 130 channels (127 sEEG), 289 markers, 0 stream breaks (max timestamp step 0.001 s)
+
+## Participants
+Handedness from the release `data_overview.md`; age and sex are not in the release. Some runs were performed with the
+non-dominant hand (see data_overview.md in sourcedata).
+
+## Privacy
+XDF header dates are reduced to year-month in scans.tsv (day 01, time dropped). Subject labels are the release labels.
+No names or identifiers in the stream descriptions.
+
+## Notes
+- pyxdf reported "likely XDF file corruption ... scanning forward" for sub-02 session_1 bubbles_1.xdf and recovered the stream; the
+  release note for sub-16 says its second session may have problems.

@@ -1,0 +1,17 @@
+{
+  "group": {
+    "Description": "Shaft label (contact name without the number)"
+  },
+  "hemisphere": {
+    "Description": "L/R from the shaft label"
+  },
+  "type": {
+    "Description": "Release 'type' column (depth)"
+  },
+  "freesurfer_label": {
+    "Description": "Release 'location' column: FreeSurfer parcellation label of the contact (Destrieux cortical atlas ctx_lh_/ctx_rh_ names, aseg subcortical names, 'Unknown')"
+  },
+  "ptd": {
+    "Description": "Release 'PTD' column (proximal tissue density, grey-matter proximity index in [-1, 1]) where released, else n/a"
+  }
+}

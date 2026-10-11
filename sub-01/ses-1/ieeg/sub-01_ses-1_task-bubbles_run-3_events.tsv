@@ -1,0 +1,22 @@
+onset	duration	trial_type	target_index	target_x	target_y	target_z	value	marker	sample
+29.64103	0.0	experiment_started	n/a	n/a	n/a	n/a	n/a	experiment_started	30352
+29.641609	0.0	new_target	0	371.0	76.0	45.0	n/a	0;new_target;[371  76  45]	30353
+35.237943	0.0	target_reached	0	371.0	76.0	45.0	n/a	0;target_reached;[371  76  45]	36084
+35.241043	0.0	new_target	1	1093.0	321.0	90.0	n/a	1;new_target;[1093  321   90]	36087
+40.968583	0.0	target_reached	1	1093.0	321.0	90.0	n/a	1;target_reached;[1093  321   90]	41952
+40.971334	0.0	new_target	2	1475.0	471.0	90.0	n/a	2;new_target;[1475  471   90]	41955
+45.838329	0.0	target_reached	2	1475.0	471.0	90.0	n/a	2;target_reached;[1475  471   90]	46938
+45.844263	0.0	new_target	3	1031.0	614.0	64.0	n/a	3;new_target;[1031  614   64]	46945
+49.501213	0.0	target_reached	3	1031.0	614.0	64.0	n/a	3;target_reached;[1031  614   64]	50689
+49.504586	0.0	new_target	4	1290.0	244.0	17.0	n/a	4;new_target;[1290  244   17]	50693
+56.181191	0.0	target_reached	4	1290.0	244.0	17.0	n/a	4;target_reached;[1290  244   17]	57530
+56.183648	0.0	new_target	5	578.0	342.0	53.0	n/a	5;new_target;[578 342  53]	57532
+61.761863	0.0	target_reached	5	578.0	342.0	53.0	n/a	5;target_reached;[578 342  53]	63244
+61.765091	0.0	new_target	6	97.0	435.0	40.0	n/a	6;new_target;[ 97 435  40]	63247
+67.856435	0.0	target_reached	6	97.0	435.0	40.0	n/a	6;target_reached;[ 97 435  40]	69485
+67.858492	0.0	new_target	7	1123.0	767.0	94.0	n/a	7;new_target;[1123  767   94]	69487
+74.29109	0.0	target_reached	7	1123.0	767.0	94.0	n/a	7;target_reached;[1123  767   94]	76074
+74.294665	0.0	new_target	8	1141.0	308.0	25.0	n/a	8;new_target;[1141  308   25]	76078
+79.32411	0.0	target_reached	8	1141.0	308.0	25.0	n/a	8;target_reached;[1141  308   25]	81228
+79.327864	0.0	new_target	9	216.0	636.0	44.0	n/a	9;new_target;[216 636  44]	81232
+79.334888	0.0	experiment_finished	n/a	n/a	n/a	n/a	n/a	experiment_finished	81239

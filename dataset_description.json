@@ -1,0 +1,48 @@
+{
+  "Name": "s500-generic-162: Decoding continuous goal-directed movement from human brain-wide intracranial recordings (Ottenhoff et al., 2025): sEEG during 3D reaching, 18 patients",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Maarten C. Ottenhoff",
+    "Maxime Verwoert",
+    "Sophocles Goulis",
+    "Simon Tousseyn",
+    "Hans P. van Dijk",
+    "Maryam Shanechi",
+    "Omid Sani",
+    "Pieter Kubben",
+    "Christian Herff"
+  ],
+  "HowToAcknowledge": "Cite Ottenhoff MC, Verwoert M, Goulis S, Tousseyn S, van Dijk HP, Shanechi M, Sani O, Kubben P, Herff C (2025) Decoding continuous goal-directed movement from human brain-wide intracranial recordings. Cell Reports, doi:10.1016/j.celrep.2025.116328, and the OSF dataset https://osf.io/e23v9/ (CC-BY-4.0).",
+  "ReferencesAndLinks": [
+    "https://osf.io/e23v9/",
+    "https://doi.org/10.1016/j.celrep.2025.116328",
+    "https://doi.org/10.1101/2025.02.05.636287"
+  ],
+  "EthicsApprovals": [
+    "Collected under the source study's approval (Maastricht University Medical Center / Epilepsy Center Kempenhaeghe; see the article doi:10.1016/j.celrep.2025.116328)"
+  ],
+  "Keywords": [
+    "sEEG",
+    "stereo-EEG",
+    "reaching",
+    "movement decoding",
+    "kinematics",
+    "Leap Motion",
+    "epilepsy",
+    "brain-computer interface"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/e23v9/",
+      "Version": "OSF project e23v9 (data.zip, data_overview.md), downloaded 2026-10-11; licence CC-By Attribution 4.0 International (OSF node licence)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "o5c_D_convert_g162.py",
+      "Description": "XDF (LSL) -> BrainVision IEEE float32 (Micromed stream, samples unchanged at the nominal 1024 Hz), markers -> events.tsv, Leap Motion stream -> physio.tsv.gz with a time column, release electrode table -> electrodes.tsv. Code in code/."
+    }
+  ]
+}

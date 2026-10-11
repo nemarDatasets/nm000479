@@ -1,0 +1,19 @@
+{
+  "age": {
+    "Description": "Not given in the release",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Not given in the release"
+  },
+  "handedness": {
+    "Description": "Release data_overview.md 'handedness' column ('?' -> n/a)",
+    "Levels": {
+      "left": "left",
+      "right": "right"
+    }
+  },
+  "group": {
+    "Description": "Epilepsy patients implanted with sEEG electrodes for clinical monitoring (release abstract)"
+  }
+}

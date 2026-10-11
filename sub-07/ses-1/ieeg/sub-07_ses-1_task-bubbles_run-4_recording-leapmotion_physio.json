@@ -1,0 +1,163 @@
+{
+  "SamplingFrequency": 89.744,
+  "StartTime": 4.709271,
+  "Columns": [
+    "time",
+    "leap_01",
+    "leap_02",
+    "leap_03",
+    "leap_04",
+    "leap_05",
+    "leap_06",
+    "leap_07",
+    "leap_08",
+    "leap_09",
+    "leap_10",
+    "leap_11",
+    "leap_12",
+    "leap_13",
+    "leap_14",
+    "leap_15",
+    "leap_16",
+    "leap_17",
+    "leap_18",
+    "leap_19",
+    "leap_20",
+    "leap_21",
+    "leap_22",
+    "leap_23",
+    "leap_24",
+    "leap_25",
+    "leap_26",
+    "leap_27",
+    "leap_28",
+    "leap_29",
+    "leap_30"
+  ],
+  "PhysioType": "generic",
+  "Manufacturer": "Leap Motion (LSL stream 'LeapLSL', 30 float channels)",
+  "leap_01": {
+    "Description": "Leap Motion stream channel 1 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_02": {
+    "Description": "Leap Motion stream channel 2 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_03": {
+    "Description": "Leap Motion stream channel 3 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_04": {
+    "Description": "Leap Motion stream channel 4 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_05": {
+    "Description": "Leap Motion stream channel 5 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_06": {
+    "Description": "Leap Motion stream channel 6 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_07": {
+    "Description": "Leap Motion stream channel 7 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_08": {
+    "Description": "Leap Motion stream channel 8 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_09": {
+    "Description": "Leap Motion stream channel 9 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_10": {
+    "Description": "Leap Motion stream channel 10 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_11": {
+    "Description": "Leap Motion stream channel 11 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_12": {
+    "Description": "Leap Motion stream channel 12 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_13": {
+    "Description": "Leap Motion stream channel 13 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_14": {
+    "Description": "Leap Motion stream channel 14 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_15": {
+    "Description": "Leap Motion stream channel 15 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_16": {
+    "Description": "Leap Motion stream channel 16 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_17": {
+    "Description": "Leap Motion stream channel 17 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_18": {
+    "Description": "Leap Motion stream channel 18 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_19": {
+    "Description": "Leap Motion stream channel 19 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_20": {
+    "Description": "Leap Motion stream channel 20 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_21": {
+    "Description": "Leap Motion stream channel 21 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_22": {
+    "Description": "Leap Motion stream channel 22 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_23": {
+    "Description": "Leap Motion stream channel 23 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_24": {
+    "Description": "Leap Motion stream channel 24 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_25": {
+    "Description": "Leap Motion stream channel 25 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_26": {
+    "Description": "Leap Motion stream channel 26 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_27": {
+    "Description": "Leap Motion stream channel 27 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_28": {
+    "Description": "Leap Motion stream channel 28 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_29": {
+    "Description": "Leap Motion stream channel 29 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "leap_30": {
+    "Description": "Leap Motion stream channel 30 (label from the XDF stream description, or generic)",
+    "Units": "n/a"
+  },
+  "time": {
+    "Description": "LSL timestamp of each Leap Motion sample relative to the first Micromed EEG sample (s); the stream is irregular (median interval 0.0111 s, max 0.820 s), so use this column rather than SamplingFrequency"
+  },
+  "Description": "Hand-tracking coordinates streamed by the Leap Motion controller (release stream 'LeapLSL'); channel labels as in the XDF stream description (generic leap_NN when the stream carries none)"
+}

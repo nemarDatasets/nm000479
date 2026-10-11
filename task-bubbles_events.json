@@ -1,0 +1,42 @@
+{
+  "trial_type": {
+    "Description": "Marker kind from the 'Bubble' LSL stream (second token of '<index>;<kind>;...' markers, first token otherwise) or recording_gap",
+    "Levels": {
+      "experiment_started": "start of the run",
+      "new_target": "a new target bubble appears",
+      "target_reached": "the hand reached the target",
+      "on_target": "hand enters the target",
+      "off_target": "hand leaves the target",
+      "experiment_finished": "end of the run",
+      "screen_dimensions": "screen size marker (value = width,height)",
+      "cursor_reset_start": "cursor reset begins",
+      "cursor_reset_end": "cursor reset ends",
+      "xt": "task-software calibration marker 'xt' (meaning not documented in the release; payload in value)",
+      "yt": "task-software calibration marker 'yt' (payload in value)",
+      "zt": "task-software calibration marker 'zt' (payload in value)",
+      "skip": "task-software marker 'skip' (payload in value)",
+      "recording_gap": "Micromed LSL stream break (pyxdf segment boundary); samples are written contiguously, the gap is not padded"
+    }
+  },
+  "target_index": {
+    "Description": "Target number within the run (first token of the marker), n/a otherwise"
+  },
+  "target_x": {
+    "Description": "Target position, first coordinate (marker payload '[x y z]', units as released)"
+  },
+  "target_y": {
+    "Description": "Target position, second coordinate"
+  },
+  "target_z": {
+    "Description": "Target position, third coordinate"
+  },
+  "value": {
+    "Description": "Remaining marker payload tokens joined by ',' (e.g. screen width,height), n/a if none"
+  },
+  "marker": {
+    "Description": "The LSL marker string as recorded"
+  },
+  "sample": {
+    "Description": "Onset in samples at the nominal rate"
+  }
+}
