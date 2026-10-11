@@ -1,0 +1,133 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Maarten C. Ottenhoff": {
+      "orcid": "0000-0001-7676-1920"
+    },
+    "Maxime Verwoert": {
+      "orcid": "0000-0002-7581-2850",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, Mental Health and Neuroscience Research Institute, Maastricht, The Netherlands"
+        }
+      ]
+    },
+    "Sophocles Goulis": {
+      "orcid": "0000-0003-4631-0867",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, Mental Health and Neuroscience Research Institute, Maastricht, The Netherlands"
+        }
+      ]
+    },
+    "Simon Tousseyn": {
+      "orcid": "0000-0003-4139-0909",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, Mental Health and Neuroscience Research Institute, Maastricht, The Netherlands"
+        },
+        {
+          "name": "Academic Center for Epileptology, Kempenheaghe/Maastricht University Medical Center, Heeze, The Netherlands"
+        }
+      ]
+    },
+    "Hans P. van Dijk": {},
+    "Maryam Shanechi": {},
+    "Omid Sani": {},
+    "Pieter Kubben": {
+      "orcid": "0000-0002-8059-523X",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, Mental Health and Neuroscience Research Institute, Maastricht, The Netherlands"
+        },
+        {
+          "name": "Academic Center for Epileptology, Kempenheaghe/Maastricht University Medical Center, Heeze, The Netherlands"
+        }
+      ]
+    },
+    "Christian Herff": {
+      "orcid": "0000-0002-5610-2618",
+      "affiliations": [
+        {
+          "name": "Department of Neurosurgery, Mental Health and Neuroscience Research Institute, Maastricht, The Netherlands"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.celrep.2025.116328",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2025.02.05.636287",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000479",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000479",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "s500-generic-162: Decoding continuous goal-directed movement from human brain-wide intracranial recordings (Ottenhoff et al., 2025): sEEG during 3D reaching, 18 patients",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "7.58 GB (129 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".eeg",
+    ".gz",
+    ".json",
+    ".mat",
+    ".md",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".xdf",
+    ".yaml"
+  ],
+  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching ('bubbles') task. Targets appeared in 3D space and hand position was tracked with a Leap Motion controller. The dataset comprises 32 runs (about 2.63 h at 1024 Hz) with electrode locations, target markers and hand kinematics, and was used to decode 12 movement kinematics from brain-wide intracranial activity.",
+  "methods_description": "sEEG was recorded with a Micromed amplifier at 1024 Hz and streamed via Lab Streaming Layer (XDF). Participants reached toward 3D targets while hand movements were captured by a Leap Motion controller (~44 Hz). Data were converted to BrainVision format, with task markers as events and hand tracking as physio files.",
+  "keywords": [
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "reaching movement"
+    },
+    {
+      "term": "movement decoding"
+    },
+    {
+      "term": "kinematics"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "brain-computer interface"
+    }
+  ],
+  "source_hash": "79d9c67750222b417f80ef76484ccfe4e9e74248d0bbf065ef0c30c4f4fe4444"
+}
