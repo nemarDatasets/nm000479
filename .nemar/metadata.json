@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Ottenhoff-2025-decoding-10.1016/j.celrep.2025.116328",
+  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients performing a 3D goal-directed reaching ('bubbles') task, with hand movements tracked by a Leap Motion controller. The dataset comprises 32 runs totalling about 2.63 hours of sEEG sampled at 1024 Hz, with event markers for target appearance and acquisition, plus electrode locations. It supports decoding of continuous movement kinematics from brain-wide intracranial activity.",
+  "methods_description": "sEEG was recorded with a Micromed amplifier at 1024 Hz and streamed via Lab Streaming Layer (XDF). Hand position was tracked with a Leap Motion controller (about 44 Hz, 30 channels). Task markers (target index and 3D position) were stored as events. Data were converted to BrainVision format with BIDS iEEG metadata and electrode tables.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Maarten C. Ottenhoff": {
       "orcid": "0000-0001-7676-1920"
@@ -55,6 +60,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "reaching movement"
+    },
+    {
+      "term": "movement decoding"
+    },
+    {
+      "term": "kinematics"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1016/j.celrep.2025.116328",
@@ -77,14 +107,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "s500-generic-162: Decoding continuous goal-directed movement from human brain-wide intracranial recordings (Ottenhoff et al., 2025): sEEG during 3D reaching, 18 patients",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "7.58 GB (129 files)"
   ],
@@ -100,34 +127,8 @@
     ".vhdr",
     ".vmrk",
     ".xdf",
-    ".yaml"
+    ".yaml",
+    ".yml"
   ],
-  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching ('bubbles') task. Targets appeared in 3D space and hand position was tracked with a Leap Motion controller. The dataset comprises 32 runs (about 2.63 h at 1024 Hz) with electrode locations, target markers and hand kinematics, and was used to decode 12 movement kinematics from brain-wide intracranial activity.",
-  "methods_description": "sEEG was recorded with a Micromed amplifier at 1024 Hz and streamed via Lab Streaming Layer (XDF). Participants reached toward 3D targets while hand movements were captured by a Leap Motion controller (~44 Hz). Data were converted to BrainVision format, with task markers as events and hand tracking as physio files.",
-  "keywords": [
-    {
-      "term": "stereo-EEG"
-    },
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "reaching movement"
-    },
-    {
-      "term": "movement decoding"
-    },
-    {
-      "term": "kinematics"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "brain-computer interface"
-    }
-  ],
-  "source_hash": "79d9c67750222b417f80ef76484ccfe4e9e74248d0bbf065ef0c30c4f4fe4444"
+  "source_hash": "5331720d0dacac63fa546ca4d5a050ed449043e2f0a01d7b37211df52f1a3646"
 }
