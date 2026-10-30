@@ -10,154 +10,154 @@
     "leap_05",
     "leap_06",
     "leap_07",
-    "leap_08",
-    "leap_09",
-    "leap_10",
+    "palm_x",
+    "palm_y",
+    "palm_z",
     "leap_11",
-    "leap_12",
-    "leap_13",
-    "leap_14",
+    "thumb_x",
+    "thumb_y",
+    "thumb_z",
     "leap_15",
-    "leap_16",
-    "leap_17",
-    "leap_18",
+    "index_x",
+    "index_y",
+    "index_z",
     "leap_19",
-    "leap_20",
-    "leap_21",
-    "leap_22",
+    "middle_x",
+    "middle_y",
+    "middle_z",
     "leap_23",
-    "leap_24",
-    "leap_25",
-    "leap_26",
+    "ring_x",
+    "ring_y",
+    "ring_z",
     "leap_27",
-    "leap_28",
-    "leap_29",
-    "leap_30"
+    "pinky_x",
+    "pinky_y",
+    "pinky_z"
   ],
   "PhysioType": "generic",
   "Manufacturer": "Leap Motion (LSL stream 'LeapLSL', 30 float channels)",
   "leap_01": {
-    "Description": "Leap Motion stream channel 1 (label from the XDF stream description, or generic)",
+    "Description": "Leap Motion stream channel 1: not labelled in the XDF stream and not used by the authors' analysis code; content not documented",
     "Units": "n/a"
   },
   "leap_02": {
-    "Description": "Leap Motion stream channel 2 (label from the XDF stream description, or generic)",
+    "Description": "Leap Motion stream channel 2: not labelled in the XDF stream and not used by the authors' analysis code; content not documented",
     "Units": "n/a"
   },
   "leap_03": {
-    "Description": "Leap Motion stream channel 3 (label from the XDF stream description, or generic)",
+    "Description": "Leap Motion stream channel 3: not labelled in the XDF stream and not used by the authors' analysis code; content not documented",
     "Units": "n/a"
   },
   "leap_04": {
-    "Description": "Leap Motion stream channel 4 (label from the XDF stream description, or generic)",
+    "Description": "Leap Motion stream channel 4: not labelled in the XDF stream and not used by the authors' analysis code; content not documented",
     "Units": "n/a"
   },
   "leap_05": {
-    "Description": "Leap Motion stream channel 5 (label from the XDF stream description, or generic)",
+    "Description": "Leap Motion stream channel 5: not labelled in the XDF stream and not used by the authors' analysis code; content not documented",
     "Units": "n/a"
   },
   "leap_06": {
-    "Description": "Leap Motion stream channel 6 (label from the XDF stream description, or generic)",
+    "Description": "Leap Motion stream channel 6: not labelled in the XDF stream and not used by the authors' analysis code; content not documented",
     "Units": "n/a"
   },
   "leap_07": {
-    "Description": "Leap Motion stream channel 7 (label from the XDF stream description, or generic)",
+    "Description": "Leap Motion stream channel 7: not labelled in the XDF stream and not used by the authors' analysis code; content not documented",
     "Units": "n/a"
   },
-  "leap_08": {
-    "Description": "Leap Motion stream channel 8 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "palm_x": {
+    "Description": "Leap Motion stream channel 8: palm position, x coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); the palm triplet is the hand position the paper decodes. Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
-  "leap_09": {
-    "Description": "Leap Motion stream channel 9 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "palm_y": {
+    "Description": "Leap Motion stream channel 9: palm position, y coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); the palm triplet is the hand position the paper decodes. Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
-  "leap_10": {
-    "Description": "Leap Motion stream channel 10 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "palm_z": {
+    "Description": "Leap Motion stream channel 10: palm position, z coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); the palm triplet is the hand position the paper decodes. Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
   "leap_11": {
-    "Description": "Leap Motion stream channel 11 (label from the XDF stream description, or generic)",
+    "Description": "Leap Motion stream channel 11: not labelled in the XDF stream and not used by the authors' analysis code; content not documented",
     "Units": "n/a"
   },
-  "leap_12": {
-    "Description": "Leap Motion stream channel 12 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "thumb_x": {
+    "Description": "Leap Motion stream channel 12: thumb finger position (point of the finger not stated), x coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
-  "leap_13": {
-    "Description": "Leap Motion stream channel 13 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "thumb_y": {
+    "Description": "Leap Motion stream channel 13: thumb finger position (point of the finger not stated), y coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
-  "leap_14": {
-    "Description": "Leap Motion stream channel 14 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "thumb_z": {
+    "Description": "Leap Motion stream channel 14: thumb finger position (point of the finger not stated), z coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
   "leap_15": {
-    "Description": "Leap Motion stream channel 15 (label from the XDF stream description, or generic)",
+    "Description": "Leap Motion stream channel 15: not labelled in the XDF stream and not used by the authors' analysis code; content not documented",
     "Units": "n/a"
   },
-  "leap_16": {
-    "Description": "Leap Motion stream channel 16 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "index_x": {
+    "Description": "Leap Motion stream channel 16: index finger position (point of the finger not stated), x coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); index/middle/ring follow the Leap Motion finger order between thumb and pinky. Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
-  "leap_17": {
-    "Description": "Leap Motion stream channel 17 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "index_y": {
+    "Description": "Leap Motion stream channel 17: index finger position (point of the finger not stated), y coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); index/middle/ring follow the Leap Motion finger order between thumb and pinky. Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
-  "leap_18": {
-    "Description": "Leap Motion stream channel 18 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "index_z": {
+    "Description": "Leap Motion stream channel 18: index finger position (point of the finger not stated), z coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); index/middle/ring follow the Leap Motion finger order between thumb and pinky. Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
   "leap_19": {
-    "Description": "Leap Motion stream channel 19 (label from the XDF stream description, or generic)",
+    "Description": "Leap Motion stream channel 19: not labelled in the XDF stream and not used by the authors' analysis code; content not documented",
     "Units": "n/a"
   },
-  "leap_20": {
-    "Description": "Leap Motion stream channel 20 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "middle_x": {
+    "Description": "Leap Motion stream channel 20: middle finger position (point of the finger not stated), x coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); index/middle/ring follow the Leap Motion finger order between thumb and pinky. Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
-  "leap_21": {
-    "Description": "Leap Motion stream channel 21 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "middle_y": {
+    "Description": "Leap Motion stream channel 21: middle finger position (point of the finger not stated), y coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); index/middle/ring follow the Leap Motion finger order between thumb and pinky. Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
-  "leap_22": {
-    "Description": "Leap Motion stream channel 22 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "middle_z": {
+    "Description": "Leap Motion stream channel 22: middle finger position (point of the finger not stated), z coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); index/middle/ring follow the Leap Motion finger order between thumb and pinky. Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
   "leap_23": {
-    "Description": "Leap Motion stream channel 23 (label from the XDF stream description, or generic)",
+    "Description": "Leap Motion stream channel 23: not labelled in the XDF stream and not used by the authors' analysis code; content not documented",
     "Units": "n/a"
   },
-  "leap_24": {
-    "Description": "Leap Motion stream channel 24 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "ring_x": {
+    "Description": "Leap Motion stream channel 24: ring finger position (point of the finger not stated), x coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); index/middle/ring follow the Leap Motion finger order between thumb and pinky. Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
-  "leap_25": {
-    "Description": "Leap Motion stream channel 25 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "ring_y": {
+    "Description": "Leap Motion stream channel 25: ring finger position (point of the finger not stated), y coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); index/middle/ring follow the Leap Motion finger order between thumb and pinky. Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
-  "leap_26": {
-    "Description": "Leap Motion stream channel 26 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "ring_z": {
+    "Description": "Leap Motion stream channel 26: ring finger position (point of the finger not stated), z coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); index/middle/ring follow the Leap Motion finger order between thumb and pinky. Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
   "leap_27": {
-    "Description": "Leap Motion stream channel 27 (label from the XDF stream description, or generic)",
+    "Description": "Leap Motion stream channel 27: not labelled in the XDF stream and not used by the authors' analysis code; content not documented",
     "Units": "n/a"
   },
-  "leap_28": {
-    "Description": "Leap Motion stream channel 28 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "pinky_x": {
+    "Description": "Leap Motion stream channel 28: pinky finger position (point of the finger not stated), x coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
-  "leap_29": {
-    "Description": "Leap Motion stream channel 29 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "pinky_y": {
+    "Description": "Leap Motion stream channel 29: pinky finger position (point of the finger not stated), y coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
-  "leap_30": {
-    "Description": "Leap Motion stream channel 30 (label from the XDF stream description, or generic)",
-    "Units": "n/a"
+  "pinky_z": {
+    "Description": "Leap Motion stream channel 30: pinky finger position (point of the finger not stated), z coordinate in the Leap Motion frame. Source: the authors' analysis code (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC and leap_to_bubble_space docstring 'palm_x, thumb_x, .., pinky_x'); Unit mm (Leap Motion coordinates; the authors' code comments give these positions in mm).",
+    "Units": "mm"
   },
   "time": {
     "Description": "LSL timestamp of each Leap Motion sample relative to the first Micromed EEG sample (s); the stream is irregular (median interval 0.0131 s, max 1.855 s), so use this column rather than SamplingFrequency"
   },
-  "Description": "Hand-tracking coordinates streamed by the Leap Motion controller (release stream 'LeapLSL'); channel labels as in the XDF stream description (generic leap_NN when the stream carries none)"
+  "Description": "Hand-tracking stream of the Leap Motion controller (release stream 'LeapLSL', 30 float channels, no labels in the stream); 18 channels named from the authors' analysis code (palm and five finger x/y/z positions), the other 12 keep generic leap_NN names"
 }

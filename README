@@ -24,8 +24,11 @@ structures."
 - `events.tsv`: the 'Bubble' LSL markers (experiment_started, new_target / target_reached with the target index and 3D position,
   experiment_finished), relative to the first EEG sample.
 - `*_recording-leapmotion_physio.tsv.gz`: the 30-channel Leap Motion hand-tracking stream ('LeapLSL'), irregularly sampled
-  (~44 Hz); the first column is the LSL time relative to the first EEG sample. Channel labels are those of the XDF stream
-  (generic `leap_NN` where the stream has none).
+  (~44 Hz); the first column is the LSL time relative to the first EEG sample. The stream carries no channel labels; 18 columns
+  are named from the authors' analysis code (github.com/mottenhoff/decoding-continuous-goal-directed-movement-from-human-brainwide-
+  intracranial-recordings, libs/load.py): stream channels 8-10 = `palm_x/y/z` (the hand position decoded in the paper), 12-14
+  thumb, 16-18 index, 20-22 middle, 24-26 ring, 28-30 pinky (x/y/z, mm; index/middle/ring by the Leap Motion finger order);
+  channels 1-7, 11, 15, 19, 23, 27 are not used by that code and keep generic `leap_NN` names (Oct 2026).
 - Electrodes: `electrode_locations.csv` of the release (x, y, z, FreeSurfer label per contact, PTD where present), written as
   `space-Other`: the release does not state the coordinate space (its MAT companion is named `elec_all_warped.mat`).
 - Runs:

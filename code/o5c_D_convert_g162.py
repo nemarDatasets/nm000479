@@ -128,6 +128,13 @@ for sub in subs:
                 lch = L["info"]["desc"][0]["channels"][0]["channel"]; lnames = [c["label"][0] for c in lch]
             except Exception:
                 lnames = [f"leap_{i+1:02d}" for i in range(LX.shape[1])]
+                # jfb1030 (Oct 2026, external review by J. Gadonneix): 18 channels named from the authors' analysis code
+                # (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC, 0-based 7-9 palm, 11-13 thumb, ... 27-29 pinky); the final sidecar
+                # text and units are written by code/jfb1030_fix_nm000479.py (run it on the output tree).
+                _P = ["palm", "thumb", "index", "middle", "ring", "pinky"]
+                _I = [7, 8, 9, 11, 12, 13, 15, 16, 17, 19, 20, 21, 23, 24, 25, 27, 28, 29]
+                _N = {i0: f"{_P[k // 3]}_{'xyz'[k % 3]}" for k, i0 in enumerate(_I)}
+                lnames = [_N.get(i, n) for i, n in enumerate(lnames)]
             med = float(np.median(np.diff(lt))) if len(lt) > 1 else float("nan")
             pp = os.path.join(od, f"{stem}_recording-leapmotion_physio.tsv.gz")
             with gzip.open(pp, "wt") as f:
