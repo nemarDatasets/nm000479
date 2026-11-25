@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients",
-  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients performing a 3D goal-directed reaching ('bubbles') task, in which targets appear in 3D space and participants reach them with a hand tracked by a Leap Motion controller. The dataset comprises 32 runs and about 2.63 hours of sEEG sampled at 1024 Hz, together with event markers, hand-kinematic tracking streams and electrode locations. It supports decoding of continuous movement kinematics from brain-wide intracranial activity.",
-  "methods_description": "sEEG was recorded with a Micromed amplifier at 1024 Hz and streamed via Lab Streaming Layer (XDF). Hand movements were tracked with a Leap Motion controller (~44 Hz, 30 channels). Task markers were recorded alongside and converted to BIDS (BrainVision format, events.tsv, physio.tsv.gz).",
+  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching ('bubbles') task. Targets appeared in 3D space and participants reached for them while hand position was tracked with a Leap Motion controller. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency sEEG activity, showing movement-related neural correlates throughout the brain, including deeper structures.",
+  "methods_description": "sEEG was recorded with a Micromed amplifier at 1024 Hz and streamed via Lab Streaming Layer (XDF). Hand kinematics were captured with a Leap Motion controller at roughly 44 Hz, and task markers recorded target appearance and target reached events. Data comprise 32 runs from 18 participants, totaling 2.63 h, and were converted to BIDS with BrainVision files, events.tsv, physio.tsv.gz and electrodes.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -65,7 +65,7 @@
       "term": "sEEG"
     },
     {
-      "term": "stereo-EEG"
+      "term": "stereotactic EEG"
     },
     {
       "term": "reaching"
@@ -75,6 +75,9 @@
     },
     {
       "term": "kinematics"
+    },
+    {
+      "term": "Leap Motion"
     },
     {
       "term": "Epilepsy",
@@ -94,7 +97,7 @@
     {
       "identifier": "10.1101/2025.02.05.636287",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000479",
@@ -130,5 +133,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "94efe368718ddf531d2fc9ada1355a834e01fb904142ba6a9e9781ca2fe9579a"
+  "source_hash": "b593687e5d6694d1946ee8b8790a118752d7396973c3a7164e2b776824a06540"
 }
