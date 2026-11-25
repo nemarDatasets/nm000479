@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients (Ottenhoff-2025-decoding-10.1016/j.celrep.2025.116328)",
+  "title": "sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients",
   "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients performing a 3D goal-directed reaching ('bubbles') task, in which targets appear in 3D space and participants reach them with a hand tracked by a Leap Motion controller. The dataset comprises 32 runs and about 2.63 hours of sEEG sampled at 1024 Hz, together with event markers, hand-kinematic tracking streams and electrode locations. It supports decoding of continuous movement kinematics from brain-wide intracranial activity.",
   "methods_description": "sEEG was recorded with a Micromed amplifier at 1024 Hz and streamed via Lab Streaming Layer (XDF). Hand movements were tracked with a Leap Motion controller (~44 Hz, 30 channels). Task markers were recorded alongside and converted to BIDS (BrainVision format, events.tsv, physio.tsv.gz).",
   "license": "CC-BY-4.0",

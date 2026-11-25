@@ -1,3 +1,7 @@
+1.0.1 2026-11-25
+  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+
 1.0.0 2026-10-12
   - BIDS conversion of OSF e23v9 (XDF) for NEMAR.
   - (Oct 2026, external review by J. Gadonneix) physio.json: 18 of the 30 Leap Motion columns named (palm/thumb/index/middle/ring/pinky x/y/z, mm) from the authors' analysis code; the other 12 stay leap_NN. Converter code/o5c_D_convert_g162.py aligned.

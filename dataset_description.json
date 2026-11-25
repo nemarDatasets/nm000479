@@ -1,5 +1,5 @@
 {
-  "Name": "sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients (Ottenhoff-2025-decoding-10.1016/j.celrep.2025.116328)",
+  "Name": "sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -44,5 +44,6 @@
       "Name": "o5c_D_convert_g162.py",
       "Description": "XDF (LSL) -> BrainVision IEEE float32 (Micromed stream, samples unchanged at the nominal 1024 Hz), markers -> events.tsv, Leap Motion stream -> physio.tsv.gz with a time column, release electrode table -> electrodes.tsv. Code in code/."
     }
-  ]
+  ],
+  "Version": "1.0.1"
 }
