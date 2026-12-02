@@ -1,3 +1,10 @@
+1.0.2 2026-12-02
+  - Enrichment: Name "sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients" -> author title.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-11-25
   - Replaced citation-slug dataset_description.json Name with concise human-readable title 'sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
   - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.

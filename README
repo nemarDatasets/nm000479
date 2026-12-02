@@ -10,6 +10,11 @@ decode 12 kinematics of goal-directed reaching behavior from 18 participants imp
 electrodes performing a 3D reaching task. [...] Neural correlates of movements are observed throughout the brain, including deeper
 structures."
 
+
+## Citation and contact
+
+Maarten C. Ottenhoff, Maxime Verwoert, Sophocles Goulis, Simon Tousseyn, Hans P. van Dijk, Maryam Shanechi, Omid Sani, Pieter Kubben, Christian Herff. "sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients (Ottenhoff et al., 2025)". https://osf.io/e23v9/. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 - OSF project e23v9 (Ottenhoff et al.), licence CC-By Attribution 4.0 International. `data.zip` holds, per participant, the
   Lab Streaming Layer recordings (`session_N/bubbles_k.xdf`) and `electrode_locations.csv`; `data_overview.md` lists hand used
@@ -76,3 +81,12 @@ No names or identifiers in the stream descriptions.
 ## Notes
 - pyxdf reported "likely XDF file corruption ... scanning forward" for sub-02 session_1 bubbles_1.xdf and recovered the stream; the
   release note for sub-16 says its second session may have problems.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Collected under the source study's approval (Maastricht University Medical Center / Epilepsy Center Kempenhaeghe; see the article doi:10.1016/j.celrep.2025.116328).
+
+## At a glance
+
+- 18 participant(s); task(s): bubbles (conversion is signal-identical; details in Conversion below).
