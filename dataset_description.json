@@ -46,5 +46,5 @@
       "Description": "XDF (LSL) -> BrainVision IEEE float32 (Micromed stream, samples unchanged at the nominal 1024 Hz), markers -> events.tsv, Leap Motion stream -> physio.tsv.gz with a time column, release electrode table -> electrodes.tsv. Code in code/."
     }
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.5"
 }
