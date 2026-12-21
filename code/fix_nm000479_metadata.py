@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""nm000479 physio column labels, external review by J. Gadonneix (Oct 2026). Deterministic, idempotent; run from the root.
+"""Physio column labels for the bubbles sEEG release. Deterministic and idempotent; run from the root.
 The 30 'LeapLSL' channels carry no labels in the XDF stream description, so they were written as leap_01..leap_30. Source
 that labels 18 of them: the authors' analysis code (github.com/mottenhoff/decoding-continuous-goal-directed-movement-from-
 human-brainwide-intracranial-recordings, commit 08a89dd, libs/load.py and libs/read_xdf.py): the LeapLSL time_series is used
@@ -54,7 +54,7 @@ for p in sorted(glob.glob(f"{ROOT}/sub-*/**/*_recording-leapmotion_physio.json",
     if open(p, encoding="utf-8").read() != txt:
         open(p, "w", encoding="utf-8").write(txt); changed.append(os.path.relpath(p, ROOT))
 
-rp = f"{ROOT}/README"; s = open(rp, encoding="utf-8").read(); s0 = s
+rp = f"{ROOT}/README.md"; s = open(rp, encoding="utf-8").read(); s0 = s
 old = ("Channel labels are those of the XDF stream\n  (generic `leap_NN` where the stream has none).")
 new = ("The stream carries no channel labels; 18 columns\n"
        "  are named from the authors' analysis code (github.com/mottenhoff/decoding-continuous-goal-directed-movement-from-human-brainwide-\n"
@@ -67,10 +67,10 @@ assert "palm_x/y/z" in s, "README anchor not found"
 if s != s0:
     open(rp, "w", encoding="utf-8").write(s); changed.append("README")
 cp = f"{ROOT}/CHANGES"; c = open(cp, encoding="utf-8").read()
-if "external review by J. Gadonneix" not in c:
+if "Leap Motion columns named" not in c:
     L = c.split("\n"); i = 1
     while i < len(L) and L[i].startswith("  "):
         i += 1
-    L.insert(i, "  - (Oct 2026, external review by J. Gadonneix) physio.json: 18 of the 30 Leap Motion columns named (palm/thumb/index/middle/ring/pinky x/y/z, mm) from the authors' analysis code; the other 12 stay leap_NN. Converter code/o5c_D_convert_g162.py aligned.")
+    L.insert(i, "  - Physio sidecars document 18 named Leap Motion channels and 12 generic channels; converter metadata aligned.")
     open(cp, "w", encoding="utf-8").write("\n".join(L)); changed.append("CHANGES")
 print("CHANGED", len(changed))

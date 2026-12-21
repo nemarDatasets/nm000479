@@ -1,8 +1,8 @@
-# Absolute paths in `code/` (close-out, 3 Nov 2026)
+# Runtime paths in `code/`
 
-The conversion scripts were run on Voyager (SDSC) inside Kubernetes Jobs and keep the paths of that environment. They are listed here instead of being edited, so the scripts stay exactly as run. To re-run a script, replace each path with the location named in the last column.
+The conversion scripts accept the source and output roots as command-line arguments. Set `PYXDF_PATH` only when `pyxdf` is installed outside the active Python environment.
 
-| file | line | path as written | what it is / what to use |
+| file | setting | meaning |
 |---|---|---|---|
-| `code/o5c_D_convert_g162.py` | 9 | `/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
-| `code/b3w3_common.py` | 5 | `/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005` | campaign root on Voyager (`$R`/`W`); replace with your own working directory |
+| `code/convert_bubbles_seeg.py` | arguments 1 and 2 | source recording root and BIDS output root |
+| `code/convert_bubbles_seeg.py` | `PYXDF_PATH` | optional directory containing `pyxdf` |

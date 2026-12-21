@@ -1,4 +1,4 @@
-# sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients (Ottenhoff et al., 2025)
+# Decoding continuous goal-directed movement from human brain-wide intracranial recordings.
 
 Stereotactic EEG recorded while patients implanted for epilepsy monitoring performed a 3D reaching task: targets
 ('bubbles') appear in 3D space and the patient moves the hand to reach them; the hand is tracked with a Leap Motion controller.
@@ -16,10 +16,23 @@ structures."
 Maarten C. Ottenhoff, Maxime Verwoert, Sophocles Goulis, Simon Tousseyn, Hans P. van Dijk, Maryam Shanechi, Omid Sani, Pieter Kubben, Christian Herff. "sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients (Ottenhoff et al., 2025)". https://osf.io/e23v9/. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
-- OSF project e23v9 (Ottenhoff et al.), licence CC-By Attribution 4.0 International. `data.zip` holds, per participant, the
+- OSF project e23v9 (Ottenhoff et al.), DOI `10.17605/osf.io/e23v9`, licence CC-BY-4.0. `data.zip` holds, per participant, the
   Lab Streaming Layer recordings (`session_N/bubbles_k.xdf`) and `electrode_locations.csv`; `data_overview.md` lists hand used
   and handedness per run. All of it is kept byte-identical in `sourcedata/osf_e23v9/`.
-- 18 participants, 32 runs, 2.63 h of sEEG at 1024 Hz (Micromed amplifier, LSL stream 'Micromed', float32 microvolts).
+- 18 participants (`sub-01` through `sub-18`), 22 sessions, 32 BrainVision sEEG runs, and 32 Leap Motion physio files. EEG is recorded at 1024 Hz with a Micromed amplifier and stored as float32 microvolts. Exact total channel counts across the 32 runs are: 3 runs × 126, 3 × 103, 1 × 115, 1 × 118, 5 × 60, 5 × 90, 1 × 111, 6 × 130, 3 × 106, 2 × 84, 1 × 66, and 1 × 56.
+
+The `sourcedata/osf_e23v9/` directory contains exactly 70 files: `data_overview.md`; 18 `electrode_locations.csv` files; 18 `elec_all_warped.mat` files; 32 `.xdf` recordings; and `sub-16/info.yaml`. Each participant directory `sub-01` through `sub-18` contains its electrode CSV, MAT companion, and one or more `session_N/bubbles_N.xdf` recordings; only `sub-16` additionally contains `info.yaml`.
+
+## Directory layout
+
+```text
+dataset_description.json, participants.tsv/json, task-bubbles_events.json, space-Other_electrodes.json
+README.md, CHANGES, LICENSE
+code/                         conversion scripts, helpers, and conversion_report.json
+sub-01/ ... sub-18/           BIDS participant/session/ieeg data
+sourcedata/osf_e23v9/         70-file OSF source inventory described above
+.nemar/metadata.json           NEMAR metadata
+```
 
 ## Content
 - `sub-XX/ses-N/ieeg/*_task-bubbles_run-k_ieeg.*`: BrainVision IEEE float32 in µV, the XDF samples unchanged, written at the
@@ -82,11 +95,15 @@ No names or identifiers in the stream descriptions.
 - pyxdf reported "likely XDF file corruption ... scanning forward" for sub-02 session_1 bubbles_1.xdf and recovered the stream; the
   release note for sub-16 says its second session may have problems.
 
-## Licence and ethics status (2026-12-02)
+## Licence and ethics status
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- This deposit is licensed CC-BY-4.0. The OSF source dataset is identified by DOI `10.17605/osf.io/e23v9`; reuse must retain the attribution and licence notice.
 - Ethics approvals recorded in dataset_description.json: Collected under the source study's approval (Maastricht University Medical Center / Epilepsy Center Kempenhaeghe; see the article doi:10.1016/j.celrep.2025.116328).
+
+## Conversion
+
+The BIDS files are a signal-identical conversion of the OSF XDF release. The conversion entry point and helper modules are in `code/`; `code/conversion_report.json` records run-level hashes and checks.
 
 ## At a glance
 
-- 18 participant(s); task(s): bubbles (conversion is signal-identical; details in Conversion below).
+- 18 participants; task: bubbles. The conversion is signal-identical; details are in the Conversion section above.

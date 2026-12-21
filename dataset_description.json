@@ -1,5 +1,5 @@
 {
-  "Name": "sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients (Ottenhoff et al., 2025)",
+  "Name": "Decoding continuous goal-directed movement from human brain-wide intracranial recordings.",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -36,14 +36,15 @@
   "SourceDatasets": [
     {
       "URL": "https://osf.io/e23v9/",
+      "DOI": "10.17605/osf.io/e23v9",
       "Version": "OSF project e23v9 (data.zip, data_overview.md), downloaded 2026-10-11; licence CC-By Attribution 4.0 International (OSF node licence)"
     }
   ],
   "GeneratedBy": [
     {
-      "Name": "o5c_D_convert_g162.py",
+      "Name": "convert_bubbles_seeg.py",
       "Description": "XDF (LSL) -> BrainVision IEEE float32 (Micromed stream, samples unchanged at the nominal 1024 Hz), markers -> events.tsv, Leap Motion stream -> physio.tsv.gz with a time column, release electrode table -> electrodes.tsv. Code in code/."
     }
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.4"
 }

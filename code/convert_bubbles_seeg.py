@@ -1,15 +1,15 @@
-"""o5c lane D: src-generic-162 (OSF e23v9, Ottenhoff et al. 2025 Cell Reports, CC-BY-4.0): LSL/XDF recordings of 18 sEEG
+"""Bubbles sEEG conversion (OSF e23v9, Ottenhoff et al. 2025 Cell Reports, CC-BY-4.0): LSL/XDF recordings of 18 sEEG
 patients doing the 3D 'bubbles' reaching task -> BIDS-iEEG. Per XDF: Micromed 'EEG' stream (1024 Hz, float32 µV) ->
 BrainVision IEEE float32 (samples unchanged, nominal rate), 'Bubble' marker stream -> events.tsv, 'LeapLSL' hand
 coordinates (30 ch, irregular ~44 Hz) -> recording-leapmotion physio.tsv.gz with a time column. Electrodes from the
 release electrode_locations.csv (coords + FreeSurfer labels; space not stated -> space-Other). XDFs byte-identical in sourcedata/.
-Usage: PYTHONPATH=<pylib with pyxdf> python o5c_D_convert_g162.py <record root (…/src-generic-162)> <bids out>"""
+Usage: PYTHONPATH=<directory with pyxdf> python convert_bubbles_seeg.py <record root> <bids out>"""
 import csv, glob, gzip, json, os, re, shutil, sys
 import numpy as np
-sys.path.insert(0, os.path.join(os.environ.get('R', '/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005'), 'work', 'o5c_D', 'pylib'))
+sys.path.insert(0, os.environ.get('PYXDF_PATH', ''))
 import pyxdf
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from b3w10_common import wtsv, wjson, write_run, sha256_file
+from conversion_helpers import wtsv, wjson, write_run, sha256_file
 
 ROOT, OUT = sys.argv[1], sys.argv[2]
 D = os.path.join(ROOT, "_x", "data.zip.d")
@@ -118,7 +118,7 @@ for sub in subs:
                    "iEEGElectrodeGroups": "Channel name = shaft label + contact number (release electrode_locations.csv); EKG+ = ECG, MKR* = Micromed marker inputs; other labels (E*, EE*) are Micromed amplifier channels not in the electrode table",
                    "Notes": f"Source: LSL/XDF stream 'Micromed' (nominal {sf:g} Hz, effective {e['info'].get('effective_srate', 'n/a')}); samples written unchanged at the nominal rate; LSL timestamps dejittered by pyxdf (clock offsets applied); {len(gaps)} stream breaks (pyxdf segments: timestamp jump > 1 s or > 500 samples) are listed in events.tsv as recording_gap. XDF header datetime reduced to year-month in scans.tsv."}
         r = write_run(od, stem, X, sf, names, units_bv, types, sidecar, ch_extra=ch_extra, markers=markers[:5000],
-                      comment=f"o5c_D_convert_g162.py: {os.path.relpath(xp, ROOT)} Micromed stream, IEEE float32")
+                      comment=f"convert_bubbles_seeg.py: {os.path.relpath(xp, ROOT)} Micromed stream, IEEE float32")
         wtsv(os.path.join(od, f"{stem}_events.tsv"), ["onset", "duration", "trial_type", "target_index", "target_x", "target_y", "target_z", "value", "marker", "sample"], rows)
         # Leap Motion physio
         leap_info = None
@@ -128,9 +128,9 @@ for sub in subs:
                 lch = L["info"]["desc"][0]["channels"][0]["channel"]; lnames = [c["label"][0] for c in lch]
             except Exception:
                 lnames = [f"leap_{i+1:02d}" for i in range(LX.shape[1])]
-                # jfb1030 (Oct 2026, external review by J. Gadonneix): 18 channels named from the authors' analysis code
+                # 18 channels named from the authors' analysis code
                 # (libs/load.py LEAP_COMPLETE_HAND_XYZ_IDC, 0-based 7-9 palm, 11-13 thumb, ... 27-29 pinky); the final sidecar
-                # text and units are written by code/jfb1030_fix_nm000479.py (run it on the output tree).
+                # text and units are written by code/fix_nm000479_metadata.py (run it on the output tree).
                 _P = ["palm", "thumb", "index", "middle", "ring", "pinky"]
                 _I = [7, 8, 9, 11, 12, 13, 15, 16, 17, 19, 20, 21, 23, 24, 25, 27, 28, 29]
                 _N = {i0: f"{_P[k // 3]}_{'xyz'[k % 3]}" for k, i0 in enumerate(_I)}
