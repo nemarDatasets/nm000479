@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Decoding continuous goal-directed movement from human brain-wide intracranial recordings.",
-  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching task. Targets appeared in 3D space and participants reached for them while hand position was tracked with a Leap Motion controller. The data supported decoding of 12 movement kinematics from low-, mid- and high-frequency activity, showing movement-related neural correlates throughout the brain, including deeper structures. This is a BIDS conversion of the OSF release.",
-  "methods_description": "sEEG was recorded at 1024 Hz with a Micromed amplifier and streamed via Lab Streaming Layer (XDF). Hand kinematics were captured with a Leap Motion controller (~44 Hz, irregularly sampled). Task markers were logged as events. Data were converted to BrainVision float32 format, with Leap Motion data stored as physio files and electrode locations provided per contact.",
+  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients performing a 3D goal-directed reaching task, in which targets appeared in 3D space and the hand was tracked with a Leap Motion controller. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency activity with preferential subspace identification (PSID). Movement-related neural correlates were found throughout the brain, including deeper structures, which supports brain-computer interface applications for people with a compromised motor cortex. This is a BIDS conversion of the OSF release.",
+  "methods_description": "sEEG was recorded with a Micromed amplifier at 1024 Hz while participants reached for 3D targets. Streams were recorded with Lab Streaming Layer (XDF) and converted to BrainVision format. Hand kinematics came from a Leap Motion controller sampled irregularly at about 44 Hz. Task markers were stored in events.tsv, and electrode locations came from the release electrode table.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -135,5 +135,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "735178cee4a801ee97c0e253e89a08985b28d57909fd95d087113b4736538657"
+  "source_hash": "617228490ca0f79c743ab5e1ed5a91ea7246cbe6d4f6c141885b75606cde7f11"
 }
