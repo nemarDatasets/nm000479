@@ -21,5 +21,6 @@
   "EEGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 12,
-  "TriggerChannelCount": 2
+  "TriggerChannelCount": 2,
+  "ECGChannelCount": 1
 }

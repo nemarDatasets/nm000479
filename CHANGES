@@ -1,3 +1,6 @@
+1.0.7	2026-12-21
+  - Added ECGChannelCount to all 32 *_ieeg.json sidecars matching *_channels.tsv.
+
 1.0.6	2026-12-21
   - Expanded the quoted OSF abstract in README.md without truncations and added .bidsignore, .gitignore, and .github/ to Directory layout.
 
