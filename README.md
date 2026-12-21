@@ -5,10 +5,7 @@ Stereotactic EEG recorded while patients implanted for epilepsy monitoring perfo
 Used in "Decoding continuous goal-directed movement from human brain-wide intracranial recordings" (Cell Reports 2025,
 doi:10.1016/j.celrep.2025.116328): 12 movement kinematics were decoded from low-, mid- and high-frequency sEEG activity with PSID.
 
-Abstract (OSF): "Reaching out your hand is an effortless yet complex behavior that is indispensable in daily life. [...] Here, we
-decode 12 kinematics of goal-directed reaching behavior from 18 participants implanted with stereotactic-electroencephalography
-electrodes performing a 3D reaching task. [...] Neural correlates of movements are observed throughout the brain, including deeper
-structures."
+Abstract (OSF): "Reaching out your hand is an effortless yet complex behavior that is indispensable in daily life. Neural correlates of reaching behavior have been observed and decoded beyond the motor cortex, but the degree and granularity of movement representation is not fully understood. Here, we decode 12 kinematics of goal-directed reaching behavior from 18 participants implanted with stereotactic-electroencephalography electrodes performing a 3D reaching task. The decoder is able to decode continuous movement kinematics using low, mid and high frequency information in all participants using preferential subspace identification (PSID). Neural correlates of movements are observed throughout the brain, including deeper structures. Switching to a goal-centric references frame enables the decoder to decode hand position, indicating that low-frequency activity is involved in higher-order processing of movements. Our results strengthen the evidence that brain-wide motor-related dynamics can be decoded and may provide opportunities for brain-computer interfaces for individuals with a compromised motor cortex."
 
 
 ## Citation and contact
@@ -26,6 +23,7 @@ The `sourcedata/osf_e23v9/` directory contains exactly 70 files: `data_overview.
 ## Directory layout
 
 ```text
+.bidsignore, .gitignore, .github/
 dataset_description.json, participants.tsv/json, task-bubbles_events.json, space-Other_electrodes.json
 README.md, CHANGES, LICENSE
 code/                         conversion scripts, helpers, and conversion_report.json

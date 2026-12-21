@@ -1,3 +1,6 @@
+1.0.6	2026-12-21
+  - Expanded the quoted OSF abstract in README.md without truncations and added .bidsignore, .gitignore, and .github/ to Directory layout.
+
 1.0.5	2026-12-21
   - Documented the combined 64 recording files (32 BrainVision sEEG + 32 Leap Motion physio) and updated the Privacy section with exact *_scans.tsv, *_physio.tsv.gz, and .xdf audit details.
 
