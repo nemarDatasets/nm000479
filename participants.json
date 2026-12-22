@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Unique participant identifier"
+  },
   "age": {
     "Description": "Not given in the release",
     "Units": "year"
