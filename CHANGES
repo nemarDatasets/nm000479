@@ -1,3 +1,7 @@
+1.0.8	2026-12-22
+  - Scrubbed XML acquisition datetime tags to year-only (2022-2024) and redacted workstation hostname tags across all 32 retained sourcedata/osf_e23v9/*.xdf headers in place while preserving stream payloads.
+  - Added regular-Git derivatives/neuralreport/ quality-control report on the current revision, cleaned code/README.md wording, and updated README.md Directory layout and Privacy sections.
+
 1.0.7	2026-12-21
   - Added ECGChannelCount to all 32 *_ieeg.json sidecars matching *_channels.tsv.
 

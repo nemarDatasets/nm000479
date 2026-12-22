@@ -15,8 +15,8 @@ Maarten C. Ottenhoff, Maxime Verwoert, Sophocles Goulis, Simon Tousseyn, Hans P.
 ## Source
 - OSF project e23v9 (Ottenhoff et al.), DOI `10.17605/osf.io/e23v9`, licence CC-BY-4.0. `data.zip` holds, per participant, the
   Lab Streaming Layer recordings (`session_N/bubbles_k.xdf`) and `electrode_locations.csv`; `data_overview.md` lists hand used
-  and handedness per run. All of it is kept byte-identical in `sourcedata/osf_e23v9/`.
-- 18 participants (`sub-01` through `sub-18`), 22 sessions, and 64 recording files total (32 BrainVision sEEG runs and 32 Leap Motion physio `*_physio.tsv.gz` files). EEG is recorded at 1024 Hz with a Micromed amplifier and stored as float32 microvolts. Exact total channel counts across the 32 runs are: 3 runs × 126, 3 × 103, 1 × 115, 1 × 118, 5 × 60, 5 × 90, 1 × 111, 6 × 130, 3 × 106, 2 × 84, 1 × 66, and 1 × 56.
+  and handedness per run. Source files are retained in `sourcedata/osf_e23v9/` (with `.xdf` XML `<datetime>` tags coarsened to year-only and workstation `<hostname>` redacted while preserving all stream payloads).
+- 18 participants (`sub-01` through `sub-18`), 22 sessions, and 64 recording files total (32 BrainVision sEEG runs at 1024 Hz and 32 Leap Motion `*_physio.tsv.gz` files). EEG is stored as float32 microvolts. Exact total channel counts across the 32 runs are: 56, 60, 66, 84, 90, 103, 106, 111, 115, 118, 126, and 130 (with multiplicities 1, 5, 1, 2, 5, 3, 3, 1, 1, 1, 3, and 6, respectively).
 
 The `sourcedata/osf_e23v9/` directory contains exactly 70 files: `data_overview.md`; 18 `electrode_locations.csv` files; 18 `elec_all_warped.mat` files; 32 `.xdf` recordings; and `sub-16/info.yaml`. Each participant directory `sub-01` through `sub-18` contains its electrode CSV, MAT companion, and one or more `session_N/bubbles_N.xdf` recordings; only `sub-16` additionally contains `info.yaml`.
 
@@ -27,6 +27,7 @@ The `sourcedata/osf_e23v9/` directory contains exactly 70 files: `data_overview.
 dataset_description.json, participants.tsv/json, task-bubbles_events.json, space-Other_electrodes.json
 README.md, CHANGES, LICENSE
 code/                         conversion scripts, helpers, and conversion_report.json
+derivatives/neuralreport/     automated signal-QC and metadata summary (README.md, dataset_description.json, report.html, summary.json)
 sub-01/ ... sub-18/           BIDS participant/session/ieeg data
 sourcedata/osf_e23v9/         70-file OSF source inventory described above
 .nemar/metadata.json           NEMAR metadata
@@ -86,7 +87,7 @@ Handedness from the release `data_overview.md`; age and sex are not in the relea
 non-dominant hand (see data_overview.md in sourcedata).
 
 ## Privacy
-Acquisition timestamps in all 22 `*_scans.tsv` files are redacted to `n/a`, and subject labels follow the release labels. All 32 compressed `*_physio.tsv.gz` tables contain purely numeric data (0 non-numeric text hits). The 32 retained OSF `.xdf` source files retain their original XML acquisition datetime tags and lab workstation hostname (`PC2262`); zero participant names appear in stream descriptions or headers.
+Acquisition timestamps in all 22 `*_scans.tsv` files are redacted to `n/a`, and subject labels follow the release labels. All 32 compressed `*_physio.tsv.gz` tables contain purely numeric data (0 non-numeric text hits). All 32 retained OSF `.xdf` source files were scrubbed in place so XML `<datetime>` tags are coarsened to year-only (`2022`–`2024`) and lab workstation `<hostname>` tags are redacted (`redacted`), with zero participant names in stream descriptions or headers.
 
 ## Notes
 - pyxdf reported "likely XDF file corruption ... scanning forward" for sub-02 session_1 bubbles_1.xdf and recovered the stream; the
