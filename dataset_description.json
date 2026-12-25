@@ -20,9 +20,6 @@
     "https://doi.org/10.1016/j.celrep.2025.116328",
     "https://doi.org/10.1101/2025.02.05.636287"
   ],
-  "EthicsApprovals": [
-    "Collected under the source study's approval (Maastricht University Medical Center / Epilepsy Center Kempenhaeghe; see the article doi:10.1016/j.celrep.2025.116328)"
-  ],
   "Keywords": [
     "sEEG",
     "stereo-EEG",
@@ -46,5 +43,5 @@
       "Description": "XDF (LSL) -> BrainVision IEEE float32 (Micromed stream, samples unchanged at the nominal 1024 Hz), markers -> events.tsv, Leap Motion stream -> physio.tsv.gz with a time column, release electrode table -> electrodes.tsv. Code in code/."
     }
   ],
-  "Version": "1.0.9"
+  "Version": "1.0.10"
 }

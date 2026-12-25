@@ -13,7 +13,7 @@
   "RecordingType": "continuous",
   "SamplingFrequency": 1024.0,
   "iEEGElectrodeGroups": "Channel name = shaft label + contact number (release electrode_locations.csv); EKG+ = ECG, MKR* = Micromed marker inputs; other labels (E*, EE*) are Micromed amplifier channels not in the electrode table",
-  "Notes": "Source: LSL/XDF stream 'Micromed' (nominal 1024 Hz, effective 1023.9998497136967); samples written unchanged at the nominal rate; LSL timestamps dejittered by pyxdf (clock offsets applied); 0 stream breaks (pyxdf segments: timestamp jump > 1 s or > 500 samples) are listed in events.tsv as recording_gap. Acquisition timestamps in scans.tsv are redacted to n/a; retained XDF headers are scrubbed to year-only datetime and redacted hostname.",
+  "Notes": "Source: LSL/XDF stream 'Micromed' (nominal 1024 Hz, effective 1023.9998497136967); samples written unchanged at the nominal rate; LSL timestamps dejittered by pyxdf (clock offsets applied); 0 stream breaks (pyxdf segments: timestamp jump > 1 s or > 500 samples) are listed in events.tsv as recording_gap. Acquisition timestamps in scans.tsv are redacted to n/a; the source XDF files are not included in this copy.",
   "RecordingDuration": 290.03125,
   "ECOGChannelCount": 0,
   "SEEGChannelCount": 81,

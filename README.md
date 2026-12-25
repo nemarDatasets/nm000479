@@ -1,6 +1,6 @@
 # Decoding continuous goal-directed movement from human brain-wide intracranial recordings.
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files (`sourcedata/`) are not part of this NEMAR copy: they were removed on 2026-12-25. They remain available from OSF, https://osf.io/e23v9/.
 
 Stereotactic EEG recorded while patients implanted for epilepsy monitoring performed a 3D reaching task: targets
 ('bubbles') appear in 3D space and the patient moves the hand to reach them; the hand is tracked with a Leap Motion controller.
@@ -12,15 +12,13 @@ Abstract (OSF): "Reaching out your hand is an effortless yet complex behavior th
 
 ## Citation and contact
 
-Maarten C. Ottenhoff, Maxime Verwoert, Sophocles Goulis, Simon Tousseyn, Hans P. van Dijk, Maryam Shanechi, Omid Sani, Pieter Kubben, Christian Herff. "sEEG during 3D goal-directed reaching ('bubbles' task), 18 epilepsy patients (Ottenhoff et al., 2025)". https://osf.io/e23v9/. This deposit is a signal-identical BIDS conversion of that release.
+Maarten C. Ottenhoff, Maxime Verwoert, Sophocles Goulis, Simon Tousseyn, Hans P. van Dijk, Maryam Shanechi, Omid Sani, Pieter Kubben, Christian Herff. "Decoding continuous goal-directed movement from human brain-wide intracranial recordings." https://osf.io/e23v9/. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 - OSF project e23v9 (Ottenhoff et al.), DOI `10.17605/osf.io/e23v9`, licence CC-BY-4.0. `data.zip` holds, per participant, the
   Lab Streaming Layer recordings (`session_N/bubbles_k.xdf`) and `electrode_locations.csv`; `data_overview.md` lists hand used
-  and handedness per run. Source files are retained in `sourcedata/osf_e23v9/` (with `.xdf` XML `<datetime>` tags coarsened to year-only and workstation `<hostname>` redacted while preserving all stream payloads).
+  and handedness per run. URL: https://osf.io/e23v9/
 - 18 participants (`sub-01` through `sub-18`), 22 sessions, and 64 recording files total (32 BrainVision sEEG runs at 1024 Hz and 32 Leap Motion `*_physio.tsv.gz` files). EEG is stored as float32 microvolts. Exact total channel counts across the 32 runs are: 56, 60, 66, 84, 90, 103, 106, 111, 115, 118, 126, and 130 (with multiplicities 1, 5, 1, 2, 5, 3, 3, 1, 1, 1, 3, and 6, respectively).
-
-The `sourcedata/osf_e23v9/` directory contains exactly 70 files: `data_overview.md`; 18 `electrode_locations.csv` files; 18 `elec_all_warped.mat` files; 32 `.xdf` recordings; and `sub-16/info.yaml`. Each participant directory `sub-01` through `sub-18` contains its electrode CSV, MAT companion, and one or more `session_N/bubbles_N.xdf` recordings; only `sub-16` additionally contains `info.yaml`.
 
 ## Directory layout
 
@@ -31,7 +29,6 @@ README.md, CHANGES, LICENSE
 code/                         conversion scripts, helpers, and conversion_report.json
 derivatives/neuralreport/     automated signal-QC and metadata summary (README.md, dataset_description.json, report.html, summary.json)
 sub-01/ ... sub-18/           BIDS participant/session/ieeg data
-sourcedata/osf_e23v9/         70-file OSF source inventory described above
 .nemar/metadata.json           NEMAR metadata
 ```
 
@@ -86,10 +83,10 @@ sourcedata/osf_e23v9/         70-file OSF source inventory described above
 
 ## Participants
 Handedness from the release `data_overview.md`; age and sex are not in the release. Some runs were performed with the
-non-dominant hand (see data_overview.md in sourcedata).
+non-dominant hand (see `data_overview.md` in the OSF release).
 
 ## Privacy
-Acquisition timestamps in all 22 `*_scans.tsv` files are redacted to `n/a`, and subject labels follow the release labels. All 32 compressed `*_physio.tsv.gz` tables contain purely numeric data (0 non-numeric text hits). All 32 retained OSF `.xdf` source files were scrubbed in place so XML `<datetime>` tags are coarsened to year-only (`2022`–`2024`) and lab workstation `<hostname>` tags are redacted (`redacted`), with zero participant names in stream descriptions or headers.
+Acquisition timestamps in all 22 `*_scans.tsv` files are redacted to `n/a`, and subject labels follow the release labels. All 32 compressed `*_physio.tsv.gz` tables contain purely numeric data (0 non-numeric text hits). The OSF `.xdf` source files are not included in this copy.
 
 ## Notes
 - pyxdf reported "likely XDF file corruption ... scanning forward" for sub-02 session_1 bubbles_1.xdf and recovered the stream; the
@@ -98,7 +95,11 @@ Acquisition timestamps in all 22 `*_scans.tsv` files are redacted to `n/a`, and 
 ## Licence and ethics status
 
 - This deposit is licensed CC-BY-4.0. The OSF source dataset is identified by DOI `10.17605/osf.io/e23v9`; reuse must retain the attribution and licence notice.
-- Ethics approvals recorded in dataset_description.json: Collected under the source study's approval (Maastricht University Medical Center / Epilepsy Center Kempenhaeghe; see the article doi:10.1016/j.celrep.2025.116328).
+- See the Ethics section for the ethics status.
+
+## Ethics
+
+The OSF record contains no ethics approval statement. The text of the associated article (doi:10.1016/j.celrep.2025.116328) could not be retrieved while this copy was prepared, so no approval is quoted here and `EthicsApprovals` is left out of `dataset_description.json`. Consult the article for the study's ethics statement.
 
 ## Conversion
 
