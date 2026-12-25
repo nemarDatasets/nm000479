@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Decoding continuous goal-directed movement from human brain-wide intracranial recordings.",
-  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching task. Targets appeared in 3D space and participants moved a hand, tracked with a Leap Motion controller, to reach them. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency activity with preferential subspace identification (PSID), showing movement-related dynamics throughout the brain, including deep structures. This is a BIDS conversion of the original OSF release.",
-  "methods_description": "sEEG was recorded with a Micromed system at 1024 Hz and streamed via Lab Streaming Layer (XDF), together with task markers and a Leap Motion hand-tracking stream (about 44 Hz, 30 channels). The XDF recordings were converted to BrainVision format (float32, µV), with markers written to events.tsv, hand tracking to physio.tsv.gz, and electrode locations to electrodes.tsv.",
+  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching task. Targets appeared in 3D space and participants moved their hand to reach them, with hand kinematics tracked by a Leap Motion controller. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency sEEG activity using preferential subspace identification (PSID), showing movement-related activity throughout the brain, including deeper structures. This is a BIDS conversion of the OSF release.",
+  "methods_description": "sEEG was recorded with a Micromed system at 1024 Hz and streamed via Lab Streaming Layer (XDF), together with task markers and a Leap Motion hand-tracking stream (~44 Hz, 30 channels). Recordings were converted to BrainVision format with events and physio files, and electrode locations were provided per contact with FreeSurfer labels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -68,7 +68,7 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "reaching"
+      "term": "reaching movement"
     },
     {
       "term": "movement decoding"
@@ -77,12 +77,13 @@
       "term": "kinematics"
     },
     {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+      "term": "epilepsy"
     },
     {
       "term": "brain-computer interface"
+    },
+    {
+      "term": "Leap Motion"
     }
   ],
   "related_identifiers": [
@@ -94,7 +95,7 @@
     {
       "identifier": "10.1101/2025.02.05.636287",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000479",
@@ -118,23 +119,19 @@
     "ieeg"
   ],
   "sizes": [
-    "11.40 GB (162 files)"
+    "7.58 GB (130 files)"
   ],
   "formats": [
-    ".csv",
     ".eeg",
     ".gz",
     ".html",
     ".json",
-    ".mat",
     ".md",
     ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".xdf",
-    ".yaml",
     ".yml"
   ],
-  "source_hash": "cd39820301551ad5fb0a3c6d842e4147955a2afe1af8732f9bd50f0d5133719a"
+  "source_hash": "37e8edabbf654f3446e97b8636616419e65e28250660f0b60eccb3e5108e2bc3"
 }
