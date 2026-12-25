@@ -1,5 +1,7 @@
 # Decoding continuous goal-directed movement from human brain-wide intracranial recordings.
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 Stereotactic EEG recorded while patients implanted for epilepsy monitoring performed a 3D reaching task: targets
 ('bubbles') appear in 3D space and the patient moves the hand to reach them; the hand is tracked with a Leap Motion controller.
 Used in "Decoding continuous goal-directed movement from human brain-wide intracranial recordings" (Cell Reports 2025,
