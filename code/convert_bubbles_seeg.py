@@ -1,7 +1,7 @@
 """Bubbles sEEG conversion (OSF e23v9, Ottenhoff et al. 2025 Cell Reports, CC-BY-4.0): LSL/XDF recordings of 18 sEEG
 patients doing the 3D 'bubbles' reaching task -> BIDS-iEEG. Per XDF: Micromed 'EEG' stream (1024 Hz, float32 µV) ->
 BrainVision IEEE float32 (samples unchanged, nominal rate), 'Bubble' marker stream -> events.tsv, 'LeapLSL' hand
-coordinates (30 ch, irregular ~44 Hz) -> recording-leapmotion physio.tsv.gz with a time column. Electrodes from the
+coordinates (30 ch, irregular) -> recording-leapmotion physio.tsv.gz with a time column. Electrodes from the
 release electrode_locations.csv (coords + FreeSurfer labels; space not stated -> space-Other). The source XDF files are
 not part of the NEMAR copy.
 Usage: PYTHONPATH=<directory with pyxdf> python convert_bubbles_seeg.py <record root> <bids out>"""

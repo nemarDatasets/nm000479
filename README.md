@@ -40,7 +40,7 @@ sub-01/ ... sub-18/           BIDS participant/session/ieeg data
 - `events.tsv`: the 'Bubble' LSL markers (experiment_started, new_target / target_reached with the target index and 3D position,
   experiment_finished), relative to the first EEG sample.
 - `*_recording-leapmotion_physio.tsv.gz`: the 30-channel Leap Motion hand-tracking stream ('LeapLSL'), irregularly sampled
-  (~44 Hz); the first column is the LSL time relative to the first EEG sample. The stream carries no channel labels; 18 columns
+  (nominal rate per run, from the median sample interval: 44.2 to 115.5 Hz, see `SamplingFrequency` in the sidecars); the first column is the LSL time relative to the first EEG sample. The stream carries no channel labels; 18 columns
   are named from the authors' analysis code (github.com/mottenhoff/decoding-continuous-goal-directed-movement-from-human-brainwide-
   intracranial-recordings, libs/load.py): stream channels 8-10 = `palm_x/y/z` (the hand position decoded in the paper), 12-14
   thumb, 16-18 index, 20-22 middle, 24-26 ring, 28-30 pinky (x/y/z, mm; index/middle/ring by the Leap Motion finger order);

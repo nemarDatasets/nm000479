@@ -1,6 +1,6 @@
 1.0.13	2026-12-26
   - *_ieeg.json (all 32): added the amplifier model, electrode manufacturer and reference stated in the article (https://doi.org/10.1016/j.celrep.2025.116328).
-  - README.md: gave the size and content of the compressed hand-tracking tables, and the source of the author list.
+  - README.md: gave the size and content of the compressed hand-tracking tables, and the source of the author list; corrected the hand-tracking sampling rate, which varies between runs.
 
 1.0.12	2026-12-26
   - README.md: added the article's aggregate age.
