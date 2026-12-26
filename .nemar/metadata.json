@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Decoding continuous goal-directed movement from human brain-wide intracranial recordings.",
-  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching task. Targets appeared in 3D space and participants reached for them while hand position was tracked with a Leap Motion controller. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency activity with preferential subspace identification (PSID), showing movement-related dynamics throughout the brain, including deep structures. This is a BIDS conversion of the OSF release.",
-  "methods_description": "sEEG was recorded with a Micromed system at 1024 Hz while participants performed a 3D reaching task, with targets ('bubbles') presented and the hand tracked by a Leap Motion controller (~44 Hz). Data were streamed via Lab Streaming Layer (XDF), then converted to BrainVision format, with markers stored as events.tsv and hand tracking as physio.tsv.gz. Electrode locations were provided per contact with FreeSurfer labels.",
+  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching task. Targets appeared in 3D space and participants reached for them while hand kinematics were tracked with a Leap Motion controller. The dataset supports decoding of 12 movement kinematics from low-, mid- and high-frequency brain-wide activity using preferential subspace identification, with relevance for brain-computer interfaces.",
+  "methods_description": "sEEG was recorded with a Micromed system at 1024 Hz, and the Leap Motion hand-tracking stream (about 44 Hz) and task markers were recorded via Lab Streaming Layer (XDF). The data were converted to BIDS as BrainVision files, with events.tsv for markers, physio.tsv.gz for hand tracking, and electrodes.tsv for contact locations. Participants performed a reaching task with 3D targets ('bubbles') using the hand tracked by the Leap Motion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -62,13 +62,13 @@
   },
   "keywords": [
     {
+      "term": "sEEG"
+    },
+    {
       "term": "stereo-EEG"
     },
     {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "reaching movement"
+      "term": "reaching"
     },
     {
       "term": "movement decoding"
@@ -77,12 +77,12 @@
       "term": "kinematics"
     },
     {
-      "term": "brain-computer interface"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -132,5 +132,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "736e8d4adc9c7f09d537807ee0c55ed382e9b7df61523bc1b506525e03362f72"
+  "source_hash": "378bbf5f4513af3a77c5527caf1325af3f98687272f7af3f19eb3a94c31bbf70"
 }
