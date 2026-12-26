@@ -1,3 +1,6 @@
+1.0.11	2026-12-25
+  - Added the ethics approval, quoted from the associated article (https://doi.org/10.1016/j.celrep.2025.116328), to EthicsApprovals and README.md.
+
 1.0.10	2026-12-25
   - README.md: removed statements about source files that are no longer included, corrected the cited dataset title, and added an Ethics section.
   - Removed EthicsApprovals, which was a paraphrase and not a quoted approval statement.
