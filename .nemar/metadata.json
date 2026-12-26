@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Decoding continuous goal-directed movement from human brain-wide intracranial recordings.",
-  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching task. Targets appeared in 3D space and participants reached for them while hand kinematics were tracked with a Leap Motion controller. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency activity with preferential subspace identification (PSID), showing movement-related dynamics across the brain, including deeper structures. This is a BIDS conversion of the OSF release.",
-  "methods_description": "sEEG was recorded with a Micromed system at 1024 Hz via Lab Streaming Layer (XDF) while patients reached for 3D targets ('bubbles'). Hand position was tracked with a Leap Motion controller at about 44 Hz. Task markers were stored as events, and electrode locations were provided per contact with FreeSurfer labels. Recordings were converted to BrainVision format with float32 values in microvolts.",
+  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching task. Targets appeared in 3D space and hand position was tracked with a Leap Motion controller. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency activity using preferential subspace identification (PSID), showing brain-wide movement representation. This is a BIDS conversion of the original OSF release.",
+  "methods_description": "sEEG was recorded with a Micromed system at 1024 Hz via Lab Streaming Layer (XDF) while participants reached toward 3D targets. Hand kinematics were recorded with a Leap Motion controller at about 44 Hz. Recordings were converted to BrainVision format, with markers stored in events.tsv and electrode locations in electrodes.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -77,12 +77,12 @@
       "term": "kinematics"
     },
     {
-      "term": "brain-computer interface"
-    },
-    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -94,7 +94,7 @@
     {
       "identifier": "10.1101/2025.02.05.636287",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000479",
@@ -132,5 +132,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b2625501033872aec86fb163afef7b09a7b42c5ea137d5d1ca5aa4b1439246cc"
+  "source_hash": "128b64a7d382398e0ca3c3b4de3b6932db1ce09b72c18e3c21939416e0c056b9"
 }
