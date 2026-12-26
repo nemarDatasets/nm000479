@@ -43,5 +43,8 @@
       "Description": "XDF (LSL) -> BrainVision IEEE float32 (Micromed stream, samples unchanged at the nominal 1024 Hz), markers -> events.tsv, Leap Motion stream -> physio.tsv.gz with a time column, release electrode table -> electrodes.tsv. Code in code/."
     }
   ],
+  "EthicsApprovals": [
+    "The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC20180451)."
+  ],
   "Version": "1.0.10"
 }

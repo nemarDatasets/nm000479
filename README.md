@@ -99,7 +99,7 @@ Acquisition timestamps in all 22 `*_scans.tsv` files are redacted to `n/a`, and 
 
 ## Ethics
 
-The OSF record contains no ethics approval statement. The text of the associated article (doi:10.1016/j.celrep.2025.116328) could not be retrieved while this copy was prepared, so no approval is quoted here and `EthicsApprovals` is left out of `dataset_description.json`. Consult the article for the study's ethics statement.
+Quoted from the associated article (https://doi.org/10.1016/j.celrep.2025.116328), section "Ethical approval": "The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC20180451). All experiments were in accordance with local guidelines and regulations and were under supervision of experienced healthcare staff. All participants joined the study voluntarily and provided written informed consent."
 
 ## Conversion
 
