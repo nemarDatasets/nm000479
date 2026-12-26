@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Decoding continuous goal-directed movement from human brain-wide intracranial recordings.",
-  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching task. Targets appeared in 3D space and participants reached for them while hand kinematics were tracked with a Leap Motion controller. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency activity with preferential subspace identification, showing brain-wide movement-related dynamics. This is a BIDS conversion of the original OSF release.",
-  "methods_description": "sEEG was recorded with a Micromed system at 1024 Hz via Lab Streaming Layer (XDF), with event markers for target appearance and target reached. Hand position was tracked with a Leap Motion controller (~44 Hz, irregularly sampled). Electrode locations were provided per contact with FreeSurfer labels. XDF recordings were converted to BrainVision format, with Leap Motion data stored as physio files.",
+  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching task. Targets appeared in 3D space and participants reached for them while hand kinematics were tracked with a Leap Motion controller. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency activity with preferential subspace identification (PSID), showing movement-related dynamics across the brain, including deeper structures. This is a BIDS conversion of the OSF release.",
+  "methods_description": "sEEG was recorded with a Micromed system at 1024 Hz via Lab Streaming Layer (XDF) while patients reached for 3D targets ('bubbles'). Hand position was tracked with a Leap Motion controller at about 44 Hz. Task markers were stored as events, and electrode locations were provided per contact with FreeSurfer labels. Recordings were converted to BrainVision format with float32 values in microvolts.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -68,7 +68,7 @@
       "term": "stereo-EEG"
     },
     {
-      "term": "reaching movement"
+      "term": "reaching"
     },
     {
       "term": "movement decoding"
@@ -94,7 +94,7 @@
     {
       "identifier": "10.1101/2025.02.05.636287",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000479",
@@ -132,5 +132,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4a4acf66159b4be9a6f5517a25d7299f9bcf7fd165582093929877077d058463"
+  "source_hash": "b2625501033872aec86fb163afef7b09a7b42c5ea137d5d1ca5aa4b1439246cc"
 }
