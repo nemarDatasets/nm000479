@@ -108,3 +108,7 @@ The BIDS files are a signal-identical conversion of the OSF XDF release. The con
 ## At a glance
 
 - 18 participants; task: bubbles. The conversion is signal-identical; details are in the Conversion section above.
+
+## Attribution note
+
+The upstream OSF/DataCite registry entry (`10.17605/osf.io/e23v9`) lists one project creator account; `dataset_description.json` `Authors` lists all nine authors of the associated study publication.
