@@ -82,7 +82,7 @@ sub-01/ ... sub-18/           BIDS participant/session/ieeg data
 - sub-18 ses-1 run-1: 2.9 min, 130 channels (127 sEEG), 289 markers, 0 stream breaks (max timestamp step 0.001 s)
 
 ## Participants
-Handedness from the release `data_overview.md`. The release gives no per-participant age or sex, so `participants.tsv` lists them as `n/a`; the article (doi:10.1016/j.celrep.2025.116328) reports 8 male and 10 female patients, age 38.9 ± 13.3 years (mean, standard deviation). Some runs were performed with the
+Handedness from the release `data_overview.md`. The release gives no per-participant age or sex, so `participants.tsv` lists them as `n/a`; the article (doi:10.1016/j.celrep.2025.116328) reports a patient age of 38.9 ± 13.3 years (mean, standard deviation) for the group. Some runs were performed with the
 non-dominant hand (see `data_overview.md` in the OSF release).
 
 ## Privacy

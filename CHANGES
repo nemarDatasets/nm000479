@@ -1,5 +1,5 @@
 1.0.12	2026-12-26
-  - README.md: added the article's aggregate age and sex.
+  - README.md: added the article's aggregate age.
   - SourceDatasets URL set to https://osf.io/e23v9.
   - code/: removed wording that described source files as retained; fixed a table in code/README.md.
 
