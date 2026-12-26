@@ -86,7 +86,7 @@ Handedness from the release `data_overview.md`. The release gives no per-partici
 non-dominant hand (see `data_overview.md` in the OSF release).
 
 ## Privacy
-Acquisition timestamps in all 22 `*_scans.tsv` files are redacted to `n/a`, and subject labels follow the release labels. All 32 compressed `*_physio.tsv.gz` tables contain purely numeric data (0 non-numeric text hits). The OSF `.xdf` source files are not included in this copy.
+Acquisition timestamps in all 22 `*_scans.tsv` files are redacted to `n/a`, and subject labels follow the release labels. All 32 compressed `*_physio.tsv.gz` tables were read in full: 538,752 rows of 31 columns (time plus the 30 Leap Motion channels), every value a number or `n/a`, with no text fields or dates. The OSF `.xdf` source files are not included in this copy.
 
 ## Notes
 - pyxdf reported "likely XDF file corruption ... scanning forward" for sub-02 session_1 bubbles_1.xdf and recovered the stream; the
@@ -111,4 +111,4 @@ The BIDS files are a signal-identical conversion of the OSF XDF release. The con
 
 ## Attribution note
 
-The upstream OSF/DataCite registry entry (`10.17605/osf.io/e23v9`) lists one project creator account; `dataset_description.json` `Authors` lists all nine authors of the associated study publication.
+The description of the OSF deposit (https://osf.io/e23v9) opens with nine names: Maarten C. Ottenhoff, Maxime Verwoert, Sophocles Goulis, Simon Tousseyn, Hans P. van Dijk, Maryam Shanechi, Omid Sani, Pieter Kubben and Christian Herff. `Authors` in `dataset_description.json` follows that list. The DataCite record of the DOI (`10.17605/osf.io/e23v9`) lists only the OSF project contributor, Maarten C. Ottenhoff, as creator.
