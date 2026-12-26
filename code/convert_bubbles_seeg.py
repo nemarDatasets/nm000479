@@ -2,8 +2,8 @@
 patients doing the 3D 'bubbles' reaching task -> BIDS-iEEG. Per XDF: Micromed 'EEG' stream (1024 Hz, float32 µV) ->
 BrainVision IEEE float32 (samples unchanged, nominal rate), 'Bubble' marker stream -> events.tsv, 'LeapLSL' hand
 coordinates (30 ch, irregular ~44 Hz) -> recording-leapmotion physio.tsv.gz with a time column. Electrodes from the
-release electrode_locations.csv (coords + FreeSurfer labels; space not stated -> space-Other). Retained sourcedata XDF
-headers are scrubbed after conversion; they are not byte-identical to the upstream release.
+release electrode_locations.csv (coords + FreeSurfer labels; space not stated -> space-Other). The source XDF files are
+not part of the NEMAR copy.
 Usage: PYTHONPATH=<directory with pyxdf> python convert_bubbles_seeg.py <record root> <bids out>"""
 import csv, glob, gzip, json, os, re, shutil, sys
 import numpy as np
@@ -117,7 +117,7 @@ for sub in subs:
                    "RecordingType": "continuous",
                    "SamplingFrequency": sf,
                    "iEEGElectrodeGroups": "Channel name = shaft label + contact number (release electrode_locations.csv); EKG+ = ECG, MKR* = Micromed marker inputs; other labels (E*, EE*) are Micromed amplifier channels not in the electrode table",
-                   "Notes": f"Source: LSL/XDF stream 'Micromed' (nominal {sf:g} Hz, effective {e['info'].get('effective_srate', 'n/a')}); samples written unchanged at the nominal rate; LSL timestamps dejittered by pyxdf (clock offsets applied); {len(gaps)} stream breaks (pyxdf segments: timestamp jump > 1 s or > 500 samples) are listed in events.tsv as recording_gap. Retained sourcedata XDF headers are scrubbed post-conversion."}
+                   "Notes": f"Source: LSL/XDF stream 'Micromed' (nominal {sf:g} Hz, effective {e['info'].get('effective_srate', 'n/a')}); samples written unchanged at the nominal rate; LSL timestamps dejittered by pyxdf (clock offsets applied); {len(gaps)} stream breaks (pyxdf segments: timestamp jump > 1 s or > 500 samples) are listed in events.tsv as recording_gap. The source XDF files are not included in this copy."}
         r = write_run(od, stem, X, sf, names, units_bv, types, sidecar, ch_extra=ch_extra, markers=markers[:5000],
                       comment=f"convert_bubbles_seeg.py: {os.path.relpath(xp, ROOT)} Micromed stream, IEEE float32")
         wtsv(os.path.join(od, f"{stem}_events.tsv"), ["onset", "duration", "trial_type", "target_index", "target_x", "target_y", "target_z", "value", "marker", "sample"], rows)
@@ -197,7 +197,7 @@ wtsv(os.path.join(OUT, "participants.tsv"), ["participant_id", "age", "sex", "ha
      [[s, "n/a", "n/a", (lambda hs: "n/a" if not hs or hs == {"?"} else ("ambidextrous" if len(hs - {"?"}) > 1 else list(hs - {"?"})[0]))(handed.get(s)), "epilepsy"] for s in subs])
 wjson(os.path.join(OUT, "participants.json"), {"age": {"Description": "Not given in the release", "Units": "year"}, "sex": {"Description": "Not given in the release"},
       "handedness": {"Description": "Release data_overview.md 'handedness' column ('?' -> n/a)", "Levels": {"left": "left", "right": "right"}}, "group": {"Description": "Epilepsy patients implanted with sEEG electrodes for clinical monitoring (release abstract)"}})
-# sourcedata: XDFs + release text files; retained XDF headers are scrubbed post-conversion
+# sourcedata: XDFs + release text files (not included in the NEMAR copy)
 SD = os.path.join(OUT, "sourcedata", "osf_e23v9")
 for dp, dn, fn in os.walk(D):
     for f in fn:

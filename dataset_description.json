@@ -32,7 +32,7 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://osf.io/e23v9/",
+      "URL": "https://osf.io/e23v9",
       "DOI": "10.17605/osf.io/e23v9",
       "Version": "OSF project e23v9 (data.zip, data_overview.md), downloaded 2026-10-11; licence CC-By Attribution 4.0 International (OSF node licence)"
     }
@@ -46,5 +46,5 @@
   "EthicsApprovals": [
     "The experimental protocol was approved by the institutional review board of Maastricht University and Epilepsy Center Kempenhaeghe (METC20180451)."
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.12"
 }

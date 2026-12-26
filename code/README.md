@@ -7,7 +7,7 @@ Conversion script: `code/convert_bubbles_seeg.py`.
 The helper modules are:
 
 | file | purpose |
-|---|---|---|---|
+|---|---|
 | `code/conversion_helpers.py` | BrainVision writing and conversion utilities |
 | `code/bids_helpers.py` | BIDS tables, JSON, BrainVision headers, and privacy helpers |
 | `code/fix_nm000479_metadata.py` | idempotent Leap Motion physio-sidecar metadata fixer |
