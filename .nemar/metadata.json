@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Decoding continuous goal-directed movement from human brain-wide intracranial recordings.",
-  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching task. Targets appeared in 3D space and hand position was tracked with a Leap Motion controller. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency activity using preferential subspace identification (PSID), showing brain-wide movement representation. This is a BIDS conversion of the original OSF release.",
-  "methods_description": "sEEG was recorded with a Micromed system at 1024 Hz via Lab Streaming Layer (XDF) while participants reached toward 3D targets. Hand kinematics were recorded with a Leap Motion controller at about 44 Hz. Recordings were converted to BrainVision format, with markers stored in events.tsv and electrode locations in electrodes.tsv.",
+  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching task. Targets appeared in 3D space and participants moved their hand to reach them, with hand kinematics tracked by a Leap Motion controller. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency sEEG activity using preferential subspace identification, showing brain-wide movement-related dynamics relevant to brain-computer interfaces.",
+  "methods_description": "sEEG was recorded with a Micromed system at 1024 Hz alongside Lab Streaming Layer markers and a Leap Motion hand-tracking stream (~44 Hz) while patients performed a 3D reaching ('bubbles') task. XDF recordings were converted to BIDS (BrainVision float32 for iEEG, events.tsv for markers, physio.tsv.gz for hand tracking), with electrode locations supplied from the release electrode table.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -62,10 +62,10 @@
   },
   "keywords": [
     {
-      "term": "sEEG"
+      "term": "stereotactic EEG"
     },
     {
-      "term": "stereo-EEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "reaching"
@@ -77,12 +77,12 @@
       "term": "kinematics"
     },
     {
+      "term": "brain-computer interface"
+    },
+    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -132,5 +132,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "128b64a7d382398e0ca3c3b4de3b6932db1ce09b72c18e3c21939416e0c056b9"
+  "source_hash": "e24dd1594b496d5892fd9607871d335f9cdf5ad95653f7e3f026b4f0a93e275d"
 }
