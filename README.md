@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000479-blue)](https://doi.org/10.82901/nemar.nm000479)
+
 # Decoding continuous goal-directed movement from human brain-wide intracranial recordings.
 
 The original source files (`sourcedata/`) are not part of this NEMAR copy: they were removed on 2026-12-25. They remain available from OSF, https://osf.io/e23v9/.
