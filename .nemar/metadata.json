@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Decoding continuous goal-directed movement from human brain-wide intracranial recordings.",
-  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients performing a 3D goal-directed reaching task, in which targets appeared in 3D space and the hand was tracked with a Leap Motion controller. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency sEEG activity using preferential subspace identification (PSID). Movement-related information was found throughout the brain, including deeper structures, which supports brain-computer interface applications for individuals with a compromised motor cortex. This is a BIDS conversion of the OSF release.",
-  "methods_description": "sEEG was recorded with a Micromed system at 1024 Hz while patients implanted for epilepsy monitoring reached for 3D targets ('bubbles'). Hand kinematics were tracked with a Leap Motion controller. Streams were recorded with Lab Streaming Layer (XDF) and converted to BrainVision format, with markers stored in events.tsv and Leap Motion data stored in physio.tsv.gz. Electrode locations were taken from the release electrode table.",
+  "description": "Stereotactic EEG (sEEG) recordings from 18 epilepsy patients implanted for clinical monitoring while they performed a 3D goal-directed reaching task. Targets appeared in 3D space and participants moved their hand to reach them, with hand kinematics tracked by a Leap Motion controller. The data were used to decode 12 movement kinematics from low-, mid- and high-frequency activity using preferential subspace identification (PSID), showing brain-wide motor-related representations. This is a BIDS conversion of the OSF release.",
+  "methods_description": "sEEG was recorded with a Micromed system at 1024 Hz alongside Lab Streaming Layer markers while participants reached for 3D targets ('bubbles'). Hand position was tracked with a Leap Motion controller (30-channel stream, irregularly sampled). XDF recordings were converted to BrainVision float32 files, markers to events.tsv, and the Leap Motion stream to physio.tsv.gz. Electrode locations were provided per contact with FreeSurfer labels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -68,7 +68,7 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "reaching"
+      "term": "reaching movement"
     },
     {
       "term": "movement decoding"
@@ -132,5 +132,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "02767371296069059416f1bb486b1f7849655f2d42e68145f18e645fc7e09dd7"
+  "source_hash": "16f13d4a6255c398d5dd8e349ae88e96e32409bbccf2dd95ac667f921faa02bc"
 }
