@@ -2,9 +2,6 @@
 
 Automated signal quality and feasibility summary for `Decoding continuous goal-directed movement from human brain-wide intracranial recordings.`.
 
-- Dataset ID: `nm000479`
-- Dataset title: `Decoding continuous goal-directed movement from human brain-wide intracranial recordings.`
-
 - **QC Status**: PASSED
 - **Modality**: IEEG
 - **Tier**: light
